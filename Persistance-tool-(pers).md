@@ -1,4 +1,4 @@
-# Pers
+# persistance
 ## Persistance(object)
 ### set(s, a, v) -> None
 Set a value for an state and action. This value is a tuple 'di' format (see [struct](https://docs.python.org/3/library/struct.html#format-characters))
