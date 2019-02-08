@@ -9,7 +9,7 @@ If you want more info about, please, contact me.
 # How to start
 If you want to execute some .py in root directory, you need a redis server up on standard port and localhost. You can use other ip:port if you modify the code.
 
-Install redis in the [official page](https://redis.io/)
+Install redis in the [official page](https://redis.io/).
 
 # Index
 ## Penv
