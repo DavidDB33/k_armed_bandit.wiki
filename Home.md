@@ -20,3 +20,11 @@ Install redis in the [official page](https://redis.io/).
 * .get(s, a) -> (double, int)
 * .get_items(s) -> generator<(int, (double, int))>
 * .flush() -> None
+## RL
+* get_best_action(s) -> int
+* get_action_value(s, a) -> (double, int)
+* get_actions(s) -> [int]
+* get_action_values(s) -> [(double, int)]
+* get_max_value(s) -> (double, int)
+* set(s, a, v) -> None
+* update(s, a, r) -> None
