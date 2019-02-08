@@ -2,7 +2,7 @@ Wiki of the modules.
 
 Only for personal use at this moment.
 
-If you want more info about, please, contact me.
+If you want more info about, please, contact me. You can contribute if you want, including the nomenclature if some name is commonly used with another name.
 
 # How to start
 If you want to execute some .py in root directory, you need a redis server up on standard port and localhost. You can use other ip:port if you modify the code.
