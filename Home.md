@@ -10,3 +10,15 @@ If you want more info about, please, contact me.
 If you want to execute some .py in root directory, you need a redis server up on standard port and localhost. You can use other ip:port if you modify the code.
 
 Install redis in the [official page](https://redis.io/)
+
+# Index
+## Penv
+* .info() -> [Info]
+* .step(a) -> double
+## Info
+* .mean -> double
+## Persistance
+* .set(s, a, v) -> None
+* .get(s, a) -> (double, int)
+* .get_items(s) -> generator<(int, (double, int))>
+* .flush() -> None
